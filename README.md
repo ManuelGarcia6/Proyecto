@@ -57,7 +57,6 @@ En las opciones 4, 5 y 6 se escribe el nombre completo del amigo; no importan la
 | `.isdecimal()` | `entradas.py` | Devuelve `True` si el texto no está vacío y todos sus caracteres son dígitos | Revisar el dato antes de usar `int()` |
 | `encoding="utf-8"` | `archivos.py` | Indica la codificación con la que se escribe y lee el archivo | Guardar bien los acentos y la ñ |
 | Dos textos seguidos sin `+` | `opciones.py` | Python une en uno solo dos textos escritos uno después del otro entre comillas | Partir un mensaje largo en dos líneas |
-| `.read()` | `archivos.py` | Lee todo el archivo como un solo texto | Cargar los datos guardados |
 | `.split("\n")` | `archivos.py` | Separa un texto en una lista, cortando en cada salto de línea | Obtener una línea por cada campo |
 | `//` | `archivos.py` | División entera: descarta los decimales cuando los números son positivos | Contar cuántos amigos completos hay en el archivo |
 
