@@ -46,7 +46,7 @@ En las opciones 4, 5 y 6 se escribe el nombre completo del amigo; no importan la
 | `archivos.py` | Carga y guarda `amigos.txt` |
 | `amigos.txt` | Datos de los amigos |
 
-## Herramientas que usé y no vi en clase
+## Herramientas adicionales que usé
 
 | Herramienta | Archivo | Qué hace | Para qué la usé |
 |---|---|---|---|
