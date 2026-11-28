@@ -4,7 +4,7 @@
 
 Cada quien tiene un grupo de amigos al que le gustaría cuidar mejor de lo que lo cuida. Se olvidan cumpleaños, se regala dos veces lo mismo, se organiza una carne asada sin acordarse de que uno del grupo es alérgico al camarón y otro no come picante. No es falta de cariño, es falta de un lugar donde esté anotado.
 
-La Organización Mundial de la Salud señala que la soledad afecta a 1 de cada 6 personas en el mundo (World Health Organization, 2025a) y que entre el 17 % y el 21 % de las personas de 13 a 29 años dice sentirla (World Health Organization, 2025b). En México, entre la población de 18 años y más, el 7.1 % se sintió sola la mayor parte o todo el tiempo en el último mes, el 35.4 % pocas o algunas veces y el 8.4 % no convivió con familiares ni amistades en ese periodo (Instituto Nacional de Estadística y Geografía [INEGI], 2026). El esfuerzo cuenta: un estudio de 18 meses con personas en un cambio importante de vida encontró que invertir más en las amistades frenaba su deterioro (Roberts y Dunbar, 2015). Además, solemos subestimar cuánto aprecian los demás que los busquemos (Liu et al., 2023).
+La Organización Mundial de la Salud señala que la soledad afecta a 1 de cada 6 personas en el mundo (World Health Organization, 2025) y que entre el 17 % y el 21 % de las personas de 13 a 29 años dice sentirla (World Health Organization, 2025). En México, entre la población de 18 años y más, el 7.1 % se sintió sola la mayor parte o todo el tiempo en el último mes, el 35.4 % pocas o algunas veces y el 8.4 % no convivió con familiares ni amistades en ese periodo (Instituto Nacional de Estadística y Geografía [INEGI], 2026). El esfuerzo cuenta: un estudio de 18 meses con personas en un cambio importante de vida encontró que invertir más en las amistades frenaba su deterioro (Roberts y Dunbar, 2015). Además, solemos subestimar cuánto aprecian los demás que los busquemos (Liu et al., 2023).
 
 Ágape es una agenda personal de amistades que atiende una parte concreta de ese problema. Guarda el cumpleaños, los gustos, las alergias, los regalos entregados, la meta y la última interacción de cada amigo. Con esos datos avisa con quién llevas más de 15 días sin hablar (un límite elegido para este proyecto) y muestra el calendario del mes con sus cumpleaños.
 
@@ -16,7 +16,7 @@ Descargar la carpeta del proyecto, abrir una terminal dentro de ella y ejecutar:
 python3 programa_principal.py
 ```
 
-En algunas computadoras el comando es `python`. El programa pide la fecha de hoy y después muestra el menú:
+En algunas computadoras el comando es `python`, en la mía normalmente uso python3. El programa pide la fecha de hoy y después muestra el menú:
 
 | Opción | Qué hace |
 |---|---|
